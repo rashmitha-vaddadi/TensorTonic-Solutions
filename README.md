@@ -22,6 +22,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 
 | Problem | Description |
 |---|---|
+| [Implement Dot Product](https://www.tensortonic.com/problems/la-dot-product?utm_source=github&utm_medium=community&utm_campaign=solutions) | Compute the algebraic dot product and geometric angle relationship for two equal-length NumPy vectors. |
 | [Feature Scaling](https://www.tensortonic.com/problems/ml-feature-scaling?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement column-wise min-max scaling and z-score standardization while handling constant features safely. |
 
 View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/rashmithavaddadi?utm_source=github&utm_medium=community&utm_campaign=solutions)
